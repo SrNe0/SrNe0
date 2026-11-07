@@ -1,4 +1,4 @@
-<h1 align="center">¡Hola! Soy Diego 👋</h1>
+<h1 align="center">¡Hola! Soy Diego </h1>
 
 <p align="center">
   <img src="typing.svg" alt="Desarrollador backend · APIs REST con Python, TypeScript y Java · Ingeniería de Sistemas, UIS · Docker, CI/CD y Linux">
@@ -8,7 +8,7 @@
 
 ## Sobre mí
 
-- Me gusta construir **APIs REST** y verlas funcionando de principio a fin 🚀
+- Me gusta construir **APIs REST** y verlas funcionando de principio a fin 
 - Tengo mi propio servidor con **Arch Linux**, donde despliego mis proyectos con **Docker** y **CI/CD** 🐧🐳
 - Mi portafolio y mis demos están en vivo: [srne0.dev](https://srne0.dev) 🌐
 - Complemento mi formación con **ciberseguridad** y estoy aprendiendo **C# / .NET** 🔐
