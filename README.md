@@ -9,9 +9,21 @@
 ## Sobre mí
 
 - Me gusta construir **APIs REST** y verlas funcionando de principio a fin 
+- En mi último trabajo mantuve APIs con **FastAPI** y **Nest.js**, procesé transacciones con colas de **AWS SQS** y encontré una falla de producción que venía de la configuración del pipeline de **CI/CD**
 - Tengo mi propio servidor con **Arch Linux**, donde despliego mis proyectos con **Docker** y **CI/CD** 🐧🐳
 - Mi portafolio y mis demos están en vivo: [srne0.dev](https://srne0.dev) 🌐
 - Complemento mi formación con **ciberseguridad** y estoy aprendiendo **C# / .NET** 🔐
+
+## En qué ando ahora
+
+- 📦 **[inventory-backend](https://github.com/SrNe0/inventory-backend)** · Java 25 + Spring Boot 4.1. Ya salió la `v0.2.0` con 59 pruebas; mi favorita lanza 8 hilos a crear la misma categoría y exige un `201` y siete `409`. Ahora voy por la `v0.3.0`: productos con SKU único y bloqueo optimista.
+- 📅 **[reservas-app](https://github.com/SrNe0/reservas-app)** · reservas y turnos para negocios pequeños. Ya tiene login con JWT y llaves foráneas compuestas para que una reserva no pueda mezclar servicios o recursos de negocios distintos. El reto que sigue: cero dobles reservas cuando dos personas piden el mismo turno al mismo tiempo.
+
+Cada repo tiene su roadmap, sus decisiones técnicas y un `PROGRESO.md` con lo que hice y lo que aprendí en cada paso.
+
+## Qué busco
+
+🔎 Un rol como **desarrollador backend junior** con Java/Spring Boot o Python. Remoto, híbrido o presencial: puedo trasladarme de ciudad.
 
 ## Tech Stack
 
