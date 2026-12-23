@@ -10,7 +10,7 @@
 
 - I like building **REST APIs** and seeing them work end to end
 - In my last job I maintained APIs with **FastAPI** and **Nest.js**, processed transactions with **AWS SQS** queues and found a production bug caused by the **CI/CD** pipeline configuration
-- I run my own **Arch Linux** server, where I deploy my projects with **Docker** and **CI/CD** 🐧🐳
+- I run my own **Arch Linux** server, where I deploy my projects with **Docker** and **CI/CD** <img src="tux.svg" height="18" alt="Linux"> 🐳
 - My portfolio and demos are live: [srne0.dev](https://srne0.dev) 🌐
 - I'm complementing my studies with **cybersecurity** and learning **C# / .NET** 🔐
 
@@ -26,7 +26,13 @@ Inventory API with Java 25 + Spring Boot 4.1: categories and products with uniqu
 
 [![Latest release](https://img.shields.io/github/v/release/SrNe0/reservas-app?style=flat-square&labelColor=1B1230&color=7F3FBF&label=version)](https://github.com/SrNe0/reservas-app/releases/latest) [![Last commit](https://img.shields.io/github/last-commit/SrNe0/reservas-app?style=flat-square&labelColor=1B1230&color=C0479F&label=last%20commit)](https://github.com/SrNe0/reservas-app/commits/main)
 
-Bookings and appointments for small businesses. No double bookings under concurrency: 50 threads request the same slot and only one booking is created. It already has roles, rotating refresh tokens and isolation between businesses; asynchronous reminders are next.
+Bookings and appointments for small businesses. No double bookings under concurrency: 50 threads request the same slot and only one booking is created. It already has roles, rotating refresh tokens and isolation between businesses. It emails a reminder 24 hours before the booking, using a Redis queue (already in `main`, not released yet).
+
+### <img src="tux.svg" height="22" alt=""> [alcor-fix](https://github.com/SrNe0/alcor-fix)
+
+[![Latest release](https://img.shields.io/github/v/release/SrNe0/alcor-fix?style=flat-square&labelColor=1B1230&color=7F3FBF&label=version)](https://github.com/SrNe0/alcor-fix/releases/latest) [![Last commit](https://img.shields.io/github/last-commit/SrNe0/alcor-fix?style=flat-square&labelColor=1B1230&color=C0479F&label=last%20commit)](https://github.com/SrNe0/alcor-fix/commits/main)
+
+A fix for the Linux driver of the Alcor AU6625 SD card reader, written in C. It is experimental and I have tested it on a single laptop. A first patch, about the ordering when the driver is removed, [is under review on linux-mmc](https://lore.kernel.org/all/20261220031231.7594-1-diegosistemas29@gmail.com/).
 
 ## What I'm looking for
 

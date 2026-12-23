@@ -10,7 +10,7 @@
 
 - Me gusta construir **APIs REST** y verlas funcionando de principio a fin 
 - En mi último trabajo mantuve APIs con **FastAPI** y **Nest.js**, procesé transacciones con colas de **AWS SQS** y encontré una falla de producción que venía de la configuración del pipeline de **CI/CD**
-- Tengo mi propio servidor con **Arch Linux**, donde despliego mis proyectos con **Docker** y **CI/CD** 🐧🐳
+- Tengo mi propio servidor con **Arch Linux**, donde despliego mis proyectos con **Docker** y **CI/CD** <img src="tux.svg" height="18" alt="Linux"> 🐳
 - Mi portafolio y mis demos están en vivo: [srne0.dev](https://srne0.dev) 🌐
 - Complemento mi formación con **ciberseguridad** y estoy aprendiendo **C# / .NET** 🔐
 
@@ -26,7 +26,13 @@ API de inventario con Java 25 + Spring Boot 4.1: categorías y productos con SKU
 
 [![Última versión](https://img.shields.io/github/v/release/SrNe0/reservas-app?style=flat-square&labelColor=1B1230&color=7F3FBF&label=versi%C3%B3n)](https://github.com/SrNe0/reservas-app/releases/latest) [![Último commit](https://img.shields.io/github/last-commit/SrNe0/reservas-app?style=flat-square&labelColor=1B1230&color=C0479F&label=%C3%BAltimo%20commit)](https://github.com/SrNe0/reservas-app/commits/main)
 
-Reservas y turnos para negocios pequeños. Cero dobles reservas bajo concurrencia: 50 hilos piden el mismo turno y queda una sola reserva. Ya tiene roles, refresh tokens rotados y aislamiento entre negocios; lo que sigue son los recordatorios asíncronos.
+Reservas y turnos para negocios pequeños. Cero dobles reservas bajo concurrencia: 50 hilos piden el mismo turno y queda una sola reserva. Ya tiene roles, refresh tokens rotados y aislamiento entre negocios. Envía un correo de recordatorio 24 horas antes de la reserva, con la cola en Redis (ya en `main`, todavía sin release).
+
+### <img src="tux.svg" height="22" alt=""> [alcor-fix](https://github.com/SrNe0/alcor-fix)
+
+[![Última versión](https://img.shields.io/github/v/release/SrNe0/alcor-fix?style=flat-square&labelColor=1B1230&color=7F3FBF&label=versi%C3%B3n)](https://github.com/SrNe0/alcor-fix/releases/latest) [![Último commit](https://img.shields.io/github/last-commit/SrNe0/alcor-fix?style=flat-square&labelColor=1B1230&color=C0479F&label=%C3%BAltimo%20commit)](https://github.com/SrNe0/alcor-fix/commits/main)
+
+Arreglo del controlador del lector de tarjetas SD Alcor AU6625 en Linux, escrito en C. Es experimental y lo he probado en un solo portátil. Un primer parche, sobre el orden al retirar el controlador, [está en revisión en linux-mmc](https://lore.kernel.org/all/20261220031231.7594-1-diegosistemas29@gmail.com/).
 
 ## Qué busco
 
