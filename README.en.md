@@ -20,13 +20,13 @@
 
 [![Latest release](https://img.shields.io/github/v/release/SrNe0/inventory-backend?style=flat-square&labelColor=1B1230&color=7F3FBF&label=version)](https://github.com/SrNe0/inventory-backend/releases/latest) [![Last commit](https://img.shields.io/github/last-commit/SrNe0/inventory-backend?style=flat-square&labelColor=1B1230&color=C0479F&label=last%20commit)](https://github.com/SrNe0/inventory-backend/commits/main)
 
-Inventory API with Java 25 + Spring Boot 4.1: categories and products with unique SKU and optimistic locking. My favorite test launches 8 threads creating the same category and expects one `201` and seven `409`. I'm now working on security: users, JWT and roles.
+Inventory API with Java 25 + Spring Boot 4.1: categories, products with unique SKU and optimistic locking, and security with JWT and roles. My favorite test launches 8 threads creating the same category and expects one `201` and seven `409`. I'm now working on inventory movements: immutable entries, exits and adjustments.
 
 ### 📅 [reservas-app](https://github.com/SrNe0/reservas-app)
 
 [![Latest release](https://img.shields.io/github/v/release/SrNe0/reservas-app?style=flat-square&labelColor=1B1230&color=7F3FBF&label=version)](https://github.com/SrNe0/reservas-app/releases/latest) [![Last commit](https://img.shields.io/github/last-commit/SrNe0/reservas-app?style=flat-square&labelColor=1B1230&color=C0479F&label=last%20commit)](https://github.com/SrNe0/reservas-app/commits/main)
 
-Bookings and appointments for small businesses. No double bookings under concurrency: 50 threads request the same slot and only one booking is created. It already has roles, rotating refresh tokens and isolation between businesses. It emails a reminder 24 hours before the booking, using a Redis queue (already in `main`, not released yet).
+Bookings and appointments for small businesses. No double bookings under concurrency: 50 threads request the same slot and only one booking is created. It already has roles, rotating refresh tokens and isolation between businesses. It emails a reminder 24 hours before the booking, using a Redis queue, and caches availability queries.
 
 ### <img src="tux.svg" height="22" alt=""> [alcor-fix](https://github.com/SrNe0/alcor-fix)
 
@@ -61,6 +61,7 @@ A fix for the Linux driver of the Alcor AU6625 SD card reader, written in C. It 
 ![MySQL](https://img.shields.io/badge/MYSQL-3B2A66?style=for-the-badge&logo=mysql&logoColor=B78AE8)
 ![MongoDB](https://img.shields.io/badge/MONGODB-3B2A66?style=for-the-badge&logo=mongodb&logoColor=B78AE8)
 ![SQLite](https://img.shields.io/badge/SQLITE-3B2A66?style=for-the-badge&logo=sqlite&logoColor=B78AE8)
+![Redis](https://img.shields.io/badge/REDIS-3B2A66?style=for-the-badge&logo=redis&logoColor=B78AE8)
 
 **DevOps and tools**
 

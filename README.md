@@ -20,13 +20,13 @@
 
 [![Última versión](https://img.shields.io/github/v/release/SrNe0/inventory-backend?style=flat-square&labelColor=1B1230&color=7F3FBF&label=versi%C3%B3n)](https://github.com/SrNe0/inventory-backend/releases/latest) [![Último commit](https://img.shields.io/github/last-commit/SrNe0/inventory-backend?style=flat-square&labelColor=1B1230&color=C0479F&label=%C3%BAltimo%20commit)](https://github.com/SrNe0/inventory-backend/commits/main)
 
-API de inventario con Java 25 + Spring Boot 4.1: categorías y productos con SKU único y bloqueo optimista. Mi prueba favorita lanza 8 hilos a crear la misma categoría y exige un `201` y siete `409`. Ahora trabajo en la seguridad: usuarios, JWT y roles.
+API de inventario con Java 25 + Spring Boot 4.1: categorías, productos con SKU único y bloqueo optimista, y seguridad con JWT y roles. Mi prueba favorita lanza 8 hilos a crear la misma categoría y exige un `201` y siete `409`. Ahora voy por los movimientos de inventario: entradas, salidas y ajustes inmutables.
 
 ### 📅 [reservas-app](https://github.com/SrNe0/reservas-app)
 
 [![Última versión](https://img.shields.io/github/v/release/SrNe0/reservas-app?style=flat-square&labelColor=1B1230&color=7F3FBF&label=versi%C3%B3n)](https://github.com/SrNe0/reservas-app/releases/latest) [![Último commit](https://img.shields.io/github/last-commit/SrNe0/reservas-app?style=flat-square&labelColor=1B1230&color=C0479F&label=%C3%BAltimo%20commit)](https://github.com/SrNe0/reservas-app/commits/main)
 
-Reservas y turnos para negocios pequeños. Cero dobles reservas bajo concurrencia: 50 hilos piden el mismo turno y queda una sola reserva. Ya tiene roles, refresh tokens rotados y aislamiento entre negocios. Envía un correo de recordatorio 24 horas antes de la reserva, con la cola en Redis (ya en `main`, todavía sin release).
+Reservas y turnos para negocios pequeños. Cero dobles reservas bajo concurrencia: 50 hilos piden el mismo turno y queda una sola reserva. Ya tiene roles, refresh tokens rotados y aislamiento entre negocios. Envía un correo de recordatorio 24 horas antes de la reserva, con la cola en Redis, y guarda en caché la consulta de disponibilidad.
 
 ### <img src="tux.svg" height="22" alt=""> [alcor-fix](https://github.com/SrNe0/alcor-fix)
 
@@ -61,6 +61,7 @@ Arreglo del controlador del lector de tarjetas SD Alcor AU6625 en Linux, escrito
 ![MySQL](https://img.shields.io/badge/MYSQL-3B2A66?style=for-the-badge&logo=mysql&logoColor=B78AE8)
 ![MongoDB](https://img.shields.io/badge/MONGODB-3B2A66?style=for-the-badge&logo=mongodb&logoColor=B78AE8)
 ![SQLite](https://img.shields.io/badge/SQLITE-3B2A66?style=for-the-badge&logo=sqlite&logoColor=B78AE8)
+![Redis](https://img.shields.io/badge/REDIS-3B2A66?style=for-the-badge&logo=redis&logoColor=B78AE8)
 
 **DevOps y herramientas**
 
